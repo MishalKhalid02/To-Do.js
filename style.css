@@ -1,0 +1,167 @@
+body {
+  background: linear-gradient(140deg, #064e3b, #043c2f, #022c22);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.header {
+  color: antiquewhite;
+  text-align: center;
+  font-style: italic;
+  font-weight: lighter;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 40px;
+}
+
+.container {
+  background-color: antiquewhite;
+  min-height: 600px;
+  width: 600px;
+  margin: 40px auto;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.btn {
+  background: linear-gradient(140deg, #064e3b, #043c2f, #022c22);
+  color: antiquewhite;
+  text-align: center;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-top: 6px;
+  height: 45px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.add-bar {
+  background-color: antiquewhite;
+  border-radius: 8px;
+  border-color: linear-gradient(140deg, #064e3b, #043c2f, #022c22);
+  border-style: solid;
+  padding: 10px;
+  display: flex;
+}
+
+#taskInput {
+  background-color: antiquewhite;
+  border-radius: 8px;
+  border-color: linear-gradient(140deg, #064e3b, #043c2f, #022c22);
+  border-style: solid;
+  padding: 10px;
+  margin-top: 6px;
+  width: 470px;
+  padding: 10px;
+  text-align: center;
+  font-size: 18px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+#Tasklist {
+  margin-top: 20px;
+  font-size: 18px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.listContainer {
+  border-color: linear-gradient(140deg, #064e3b, #043c2f, #022c22);
+  border-radius: 8px;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  border-style: solid;
+  background-color: antiquewhite;
+  height: 600px;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.listContainer::-webkit-scrollbar {
+  width: 10px;
+}
+
+.listContainer::-webkit-scrollbar-track {
+  background: antiquewhite;
+  border-radius: 10px;
+}
+
+.listContainer::-webkit-scrollbar-thumb {
+  background: linear-gradient(140deg, #064e3b, #043c2f, #022c22);
+  border-radius: 10px;
+}
+
+.listContainer::-webkit-scrollbar-thumb:hover {
+  background: #022c22;
+}
+.task {
+  margin-top: 10px;
+  background: #b2b7aa;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.task-text {
+  flex: 1;
+}
+
+.check {
+  accent-color:#022c22;
+  color: antiquewhite;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.editBtn,
+.deleteBtn {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  background: linear-gradient(140deg, #064e3b, #043c2f, #022c22);
+  color: antiquewhite;
+  border-radius: 8px;
+  border: none;
+  padding: 0 16px;
+  cursor: pointer;
+  font-size: 14px;
+  height: 35px;
+}
+
+#showAll,
+#showCompleted,
+#clearCompleted {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  background: linear-gradient(140deg, #064e3b, #043c2f, #022c22);
+  color: antiquewhite;
+  text-align: center;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-top: 6px;
+  height: 45px;
+}
+
+.btn:hover,
+.editBtn:hover,
+.deleteBtn:hover,
+#showAll:hover,
+#showCompleted:hover,
+#clearCompleted:hover {
+  opacity: 0.85;
+}
